@@ -1,73 +1,80 @@
-# Welcome to your Lovable project
+# Zennosquad Company Website
 
-## Project info
+This repository contains the source code for the official Zennosquad company website. The website serves as the primary source of information about our company, services, and team.
 
-**URL**: https://lovable.dev/projects/0466b574-7754-441d-8280-ab0e0e67a87d
+## 🚀 Overview
 
-## How can I edit this code?
+The Zennosquad website is designed to provide a comprehensive overview of our company. It includes sections detailing our services, showcasing our portfolio, introducing our team, and offering ways to get in touch with us.
 
-There are several ways of editing your application.
+## ✨ Features
 
-**Use Lovable**
+*   **Home Page:** An engaging landing page with a summary of what we do.
+*   **About Us:** Information about the company's mission, vision, and history.
+*   **Services:** A detailed description of the services offered by Zennosquad.
+*   **Portfolio/Projects:** A showcase of our past work and successful projects.
+*   **Contact Page:** A form and contact details for inquiries and communication.
+*   **Responsive Design:** Fully responsive layout for optimal viewing on all devices (desktops, tablets, and mobile phones).
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/0466b574-7754-441d-8280-ab0e0e67a87d) and start prompting.
+## 🛠️ Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+*   **Frontend:** [e.g., React, Next.js, Vue.js]
+*   **Styling:** [e.g., Tailwind CSS, CSS Modules, Styled-Components]
+*   **Deployment:** [e.g., Vercel, Netlify, AWS]
 
-**Use your preferred IDE**
+## 📦 Getting Started
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Prerequisites
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+*   Node.js (v18.x or later)
+*   npm, yarn, or pnpm
 
-Follow these steps:
+### Installation
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+1.  Clone the repository:
+    ```bash
+    git clone https://github.com/your-username/zennosquad-website.git
+    ```
+2.  Navigate to the project directory:
+    ```bash
+    cd zennosquad-website
+    ```
+3.  Install the dependencies:
+    ```bash
+    npm install
+    # or
+    yarn install
+    # or
+    pnpm install
+    ```
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+## 🏃 Usage
 
-# Step 3: Install the necessary dependencies.
-npm i
+To start the development server, run the following command:
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+```bash
 npm run dev
+# or
+yarn dev
+# or
+pnpm dev
 ```
 
-**Edit a file directly in GitHub**
+Open [http://localhost:3000](http://localhost:3000) in your browser to see the result.
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🤝 Contributing
 
-**Use GitHub Codespaces**
+Contributions are welcome! If you have suggestions for improving the website, please feel free to open an issue or submit a pull request.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+1.  Fork the Project
+2.  Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3.  Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4.  Push to the Branch (`git push origin feature/AmazingFeature`)
+5.  Open a Pull Request
 
-## What technologies are used for this project?
+## 📄 License
 
-This project is built with:
+This project is licensed under the [MIT License](LICENSE.md).
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+---
 
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/0466b574-7754-441d-8280-ab0e0e67a87d) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+© 2024 Zennosquad. All Rights Reserved.
