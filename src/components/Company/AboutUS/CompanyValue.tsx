@@ -52,7 +52,7 @@ export default function CompanyValuesSection() {
             ref={valuesRef}
             className="py-16 sm:py-20 text-white"
             style={{
-                backgroundImage: "url('https://www.canopusinfosystems.com/wp-content/themes/canopus/assets/images/value-bg.jpg')",
+                backgroundImage: "url('https://www.canopusinfosystems.com/wp-content/themes/ZennoSquad/assets/images/value-bg.jpg')",
                 backgroundSize: 'cover',
                 backgroundPosition: 'center'
             }}

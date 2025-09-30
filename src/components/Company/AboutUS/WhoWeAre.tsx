@@ -59,7 +59,7 @@ export default function WhoWeAreSection() {
                 <div ref={whoWeAreRef} className="grid grid-cols-1 lg:grid-cols-2 gap-8 sm:gap-12 items-center">
                     <div className={`space-y-4 sm:space-y-6 text-base sm:text-lg text-gray-700 transition-all duration-1000 ease-out ${isWhoWeAreVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-full'}`}>
                         <p>
-                            At Canopus Infosystems, we are a global IT brand helping businesses solve their technology challenges. Our team of skilled professionals is dedicated to delivering high-quality, reliable, and scalable solutions that drive growth and efficiency.
+                            At ZennoSquads, we are a global IT brand helping businesses solve their technology challenges. Our team of skilled professionals is dedicated to delivering high-quality, reliable, and scalable solutions that drive growth and efficiency.
                         </p>
                     </div>
                     <div className={`transition-all duration-1000 ease-out ${isWhoWeAreVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-full'}`}>
