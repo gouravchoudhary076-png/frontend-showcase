@@ -61,7 +61,7 @@ export const Footer: React.FC = () => {
                         {/* Placeholder for Logo */}
                         <svg className="h-12 w-auto" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
                            <path d="M50 0L100 50L50 100L0 50L50 0Z" fill="#84CC16"/>
-                           <text x="10" y="70" fontFamily="Arial" fontSize="12" fill="white" className="font-bold">CANOPUS</text>
+                           <text x="10" y="70" fontFamily="Arial" fontSize="12" fill="white" className="font-bold">ZennoSquad</text>
                         </svg>
                     </div>
                     <div className="flex items-center space-x-6 text-gray-400">
@@ -119,7 +119,7 @@ export const Footer: React.FC = () => {
                 {/* Bottom Section: Copyright */}
                 <div className="flex flex-col sm:flex-row justify-between items-center py-6 text-sm">
                     <p className="text-gray-400 mb-4 sm:mb-0">
-                        Copyright by <strong className="text-white">Canopus Infosystems Pvt. Ltd.</strong> | All rights reserved.
+                        Copyright by <strong className="text-white">ZennoSquads Pvt. Ltd.</strong> | All rights reserved.
                     </p>
                     <div className="flex space-x-6">
                         <a href="#" className="hover:text-white transition-colors">Privacy Policy</a>

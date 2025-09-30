@@ -78,7 +78,7 @@ export default function Navbar() {
               </svg>
             </span>
             <span className="text-xl font-semibold tracking-tight text-gray-900">
-              Canopus Infosystem
+              ZennoSquad
             </span>
           </a>
 
