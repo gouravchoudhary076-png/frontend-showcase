@@ -14,7 +14,7 @@ export default function StatsSection() {
     <div className="py-20 bg-gradient-to-b from-white to-gray-50">
       <div className="max-w-7xl mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-3xl font-bold text-gray-800">Experience Assured ROI with Canopus Infosystems</h2>
+          <h2 className="text-3xl font-bold text-gray-800">Experience Assured ROI with ZennoSquads</h2>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
           {stats.map(stat => (

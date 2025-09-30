@@ -49,11 +49,11 @@ export default function FeaturesSection() {
 
     return (
         <>
-            {/* 3. Why Canopus Section */}
+            {/* 3. Why ZennoSquad Section */}
             <section ref={whyCanopusRef} className="py-20 lg:py-24 bg-gray-900 text-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
-                        <h2 className="text-4xl font-bold">Why <span className="text-cyan-400">Canopus</span> for Business Intelligence?</h2>
+                        <h2 className="text-4xl font-bold">Why <span className="text-cyan-400">ZennoSquad</span> for Business Intelligence?</h2>
                     </div>
                     <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
                         {[

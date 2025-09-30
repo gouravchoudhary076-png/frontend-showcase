@@ -27,7 +27,7 @@ const IntroSection = () => {
         </h2>
         <div className="mt-6 max-w-4xl mx-auto text-lg text-gray-600 space-y-5">
           <p>
-            Every industry is different, and so are the challenges faced by them. At Canopus Infosystems, our professionals have an in-depth understanding of software development and data analytics across industries and ensure you solve even the most unexpected and challenging situations.
+            Every industry is different, and so are the challenges faced by them. At ZennoSquads, our professionals have an in-depth understanding of software development and data analytics across industries and ensure you solve even the most unexpected and challenging situations.
           </p>
           <p>
             This gives you a choice between an IT Vendor who knows tech or a technology partner who can help you speed up growth. Our expertise combined with 15+ years of experience in Data Analytics and BI across industries can help you be future ready.
