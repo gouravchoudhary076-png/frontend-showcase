@@ -1,4 +1,4 @@
-"use client";
+
 import Navbar from "@/components/Navbar";
 import Hero from "@/components/Hero";
 import ServicesGrid from "@/components/ServicesGrid";
@@ -32,7 +32,7 @@ export default function HomePage() {
 
       <FAQAccordian />
 
-    
+
 
 
     </>
