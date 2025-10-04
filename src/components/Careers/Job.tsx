@@ -3,8 +3,15 @@
 import React from 'react';
 import { Search, MapPin, ChevronDown } from 'lucide-react';
 
+interface JobCardProps {
+  title: string;
+  department: string;
+  location: string;
+  type: string;
+}
+
 // Reusable Job Card with a fresh theme
-const JobCard = ({ title, department, location, type }) => (
+const JobCard = ({ title, department, location, type }: JobCardProps) => (
   <div className="bg-white p-6 rounded-xl border border-gray-200/80 hover:border-emerald-500/50 hover:shadow-lg transition-all duration-300 group">
     <div className="flex justify-between items-start">
       <div>

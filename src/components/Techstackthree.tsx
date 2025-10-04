@@ -4,33 +4,39 @@ import { motion } from "framer-motion";
 
 // --- Data Arrays ---
 const mobileAppsStack = [
-  { name: "React Native", logoUrl: "https://placehold.co/100x100/FFF/333?text=RN" },
-  { name: "Flutter", logoUrl: "https://placehold.co/100x100/FFF/333?text=Flutter" },
-  { name: "Android", logoUrl: "https://placehold.co/100x100/FFF/333?text=Android" },
-  { name: "iOS", logoUrl: "https://placehold.co/100x100/FFF/333?text=iOS" },
+  { name: "React Native", logoUrl: "/react_border.png" },
+  { name: "Flutter", logoUrl: "/flutter.png" },
+  { name: "Android", logoUrl: "/android.png" },
+  { name: "iOS", logoUrl: "/ios.png" },
 ];
 
 const webFrontendStack = [
-  { name: "React JS", logoUrl: "https://placehold.co/100x100/FFF/333?text=React" },
-  { name: "Angular", logoUrl: "https://placehold.co/100x100/FFF/333?text=Angular" },
-  { name: "Redux", logoUrl: "https://placehold.co/100x100/FFF/333?text=Redux" },
-  { name: "TypeScript", logoUrl: "https://placehold.co/100x100/FFF/333?text=TS" },
-  { name: "Bootstrap", logoUrl: "https://placehold.co/100x100/FFF/333?text=BS" },
-  { name: "HTML", logoUrl: "https://placehold.co/100x100/FFF/333?text=HTML" },
-  { name: "CSS", logoUrl: "https://placehold.co/100x100/FFF/333?text=CSS" },
+  { name: "React JS", logoUrl: "/reactjs.png" },
+  { name: "Angular", logoUrl: "/angular.png" },
+  { name: "Redux", logoUrl: "/redux.png" },
+  { name: "TypeScript", logoUrl: "/typescript.png" },
+  { name: "Bootstrap", logoUrl: "/bootstrap.png" },
+  { name: "HTML", logoUrl: "/html.png" },
+  { name: "CSS", logoUrl: "/css.png" },
 ];
 
 const backendStack = [
-  { name: "NodeJS", logoUrl: "https://placehold.co/100x100/FFF/333?text=Node" },
-  { name: "Express.js", logoUrl: "https://placehold.co/100x100/FFF/333?text=Ex" },
-  { name: "NestJS", logoUrl: "https://placehold.co/100x100/FFF/333?text=Nest" },
-  { name: "Socket.io", logoUrl: "https://placehold.co/100x100/FFF/333?text=Socket" },
-  { name: "Laravel", logoUrl: "https://placehold.co/100x100/FFF/333?text=Laravel" },
-  { name: "Gosu", logoUrl: "https://placehold.co/100x100/FFF/333?text=Gs" },
+  { name: "NodeJS", logoUrl: "/nodejs.png" },
+  { name: "Express.js", logoUrl: "/expressjs.png" },
+  { name: "NestJS", logoUrl: "/nestjs.png" },
+  { name: "Socket.io", logoUrl: "/socketio.png" },
+  { name: "Laravel", logoUrl: "/laravel.png" },
+  { name: "Gosu", logoUrl: "/gosu.png" },
 ];
 
 // --- Reusable Component with Framer Motion ---
-const TechCategory = ({ title, technologies }) => {
+const TechCategory = ({
+  title,
+  technologies,
+}: {
+  title: string;
+  technologies: { name: string; logoUrl: string }[];
+}) => {
   return (
     <motion.div
       className="bg-gradient-to-b from-white to-[#f7fafc] p-6 sm:p-8 rounded-xl shadow-lg border border-gray-200 h-full"

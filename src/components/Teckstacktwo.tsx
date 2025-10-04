@@ -5,36 +5,36 @@ import { useInView } from "react-intersection-observer";
 
 // --- Data Arrays ---
 const dataStack = [
-  { name: "MongoDB", logoUrl: "https://placehold.co/100x100/FFF/333?text=Mongo" },
-  { name: "PostgreSQL", logoUrl: "https://placehold.co/100x100/FFF/333?text=Postgre" },
-  { name: "MySQL", logoUrl: "https://placehold.co/100x100/FFF/333?text=MySQL" },
-  { name: "MariaDB", logoUrl: "https://placehold.co/100x100/FFF/333?text=MariaDB" },
-  { name: "Data Studio", logoUrl: "https://placehold.co/100x100/FFF/333?text=DataSt" },
-  { name: "Tableau", logoUrl: "https://placehold.co/100x100/FFF/333?text=Tableau" },
-  { name: "Data Lake", logoUrl: "https://placehold.co/100x100/FFF/333?text=Lake" },
-  { name: "Redshift", logoUrl: "https://placehold.co/100x100/FFF/333?text=Redshift" },
-  { name: "Power BI", logoUrl: "https://placehold.co/100x100/FFF/333?text=PowerBI" },
+  { name: "MongoDB", logoUrl: "/mongodb.png" },
+  { name: "PostgreSQL", logoUrl: "/postgresql.png" },
+  { name: "MySQL", logoUrl: "/mysql.png" },
+  { name: "MariaDB", logoUrl: "/mariadb.png" },
+  { name: "Data Studio", logoUrl: "/Data studio.png" },
+  { name: "Tableau", logoUrl: "/tableau.png" },
+  { name: "Data Lake", logoUrl: "/Data lake.png" },
+  { name: "Redshift", logoUrl: "/redshift.png" },
+  { name: "Power BI", logoUrl: "/Power_Bi.png" },
 ];
 
 const cloudStack = [
-  { name: "AWS", logoUrl: "https://placehold.co/100x100/FFF/333?text=AWS" },
-  { name: "Google Cloud", logoUrl: "https://placehold.co/100x100/FFF/333?text=GCP" },
-  { name: "Azure", logoUrl: "https://placehold.co/100x100/FFF/333?text=Azure" },
-  { name: "Jenkins", logoUrl: "https://placehold.co/100x100/FFF/333?text=Jenkins" },
-  { name: "Kubernetes", logoUrl: "https://placehold.co/100x100/FFF/333?text=K8s" },
-  { name: "Snowflake", logoUrl: "https://placehold.co/100x100/FFF/333?text=Snow" },
-  { name: "Github", logoUrl: "https://placehold.co/100x100/FFF/333?text=GitHub" },
-  { name: "Docker", logoUrl: "https://placehold.co/100x100/FFF/333?text=Docker" },
+  { name: "AWS", logoUrl: "/aws.png" },
+  { name: "Google Cloud", logoUrl: "/Google Cloud.png" },
+  { name: "Azure", logoUrl: "/azure.png" },
+  { name: "Jenkins", logoUrl: "/jenkins.png" },
+  { name: "Kubernetes", logoUrl: "/kubernetes.png" },
+  { name: "Snowflake", logoUrl: "/snowflake.png" },
+  { name: "Github", logoUrl: "/Github-1.png" },
+  { name: "Docker", logoUrl: "/docker.png" },
 ];
 
 const enterpriseStack = [
-  { name: "Guidewire", logoUrl: "https://placehold.co/100x100/FFF/333?text=Guide" },
-  { name: "Salesforce", logoUrl: "https://placehold.co/100x100/FFF/333?text=SF" },
-  { name: "SAP", logoUrl: "https://placehold.co/100x100/FFF/333?text=SAP" },
-  { name: "Oracle", logoUrl: "https://placehold.co/100x100/FFF/333?text=Oracle" },
-  { name: "Workday", logoUrl: "https://placehold.co/100x100/FFF/333?text=Workday" },
-  { name: "ZOHO", logoUrl: "https://placehold.co/100x100/FFF/333?text=ZOHO" },
-  { name: "ServiceNow", logoUrl: "https://placehold.co/100x100/FFF/333?text=Service" },
+  { name: "Guidewire", logoUrl: "/guidewire.jpg" },
+  { name: "Salesforce", logoUrl: "/Salesforce-1.png" },
+  { name: "SAP", logoUrl: "/SAP-icon-1.png" },
+  { name: "Oracle", logoUrl: "/oracle.jpg" },
+  { name: "Workday", logoUrl: "/workday.png" },
+  { name: "ZOHO", logoUrl: "/zoho.png" },
+  { name: "ServiceNow", logoUrl: "/Servicenow.jpg" },
 ];
 
 // --- Animation Variants ---
@@ -49,7 +49,13 @@ const columnVariants = {
 };
 
 // --- Tech Category Component ---
-const TechCategory = ({ title, technologies }) => {
+const TechCategory = ({
+  title,
+  technologies,
+}: {
+  title: string;
+  technologies: { name: string; logoUrl: string }[];
+}) => {
   const { ref, inView } = useInView({ threshold: 0.1 });
 
   return (

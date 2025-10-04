@@ -24,14 +24,9 @@ export default function QualityBadgesSection() {
                 </div>
                 <div className="flex justify-center items-center flex-wrap gap-8 sm:gap-12">
                     <div className={`transition-all duration-500 ease-out ${isBadgesVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-1/2'}`}>
-                        <img src="https://www.canopusinfosystems.com/wp-content/uploads/2021/09/iso.png" alt="ISO Badge" className="h-20 sm:h-24 w-auto" />
+                        <img src="" className="h-20 sm:h-24 w-auto" />
                     </div>
-                    <div className={`transition-all duration-500 ease-out ${isBadgesVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-0'}`} style={{ transitionDelay: '250ms' }}>
-                        <img src="https://www.canopusinfosystems.com/wp-content/uploads/2021/09/9001.png" alt="ISO 9001 Badge" className="h-20 sm:h-24 w-auto" />
-                    </div>
-                    <div className={`transition-all duration-500 ease-out ${isBadgesVisible ? 'opacity-100 scale-100' : 'opacity-0 scale-0'}`} style={{ transitionDelay: '500ms' }}>
-                        <img src="https://www.canopusinfosystems.com/wp-content/uploads/2021/09/cmmi.png" alt="CMMI Badge" className="h-20 sm:h-24 w-auto" />
-                    </div>
+                  
                 </div>
             </div>
         </section>

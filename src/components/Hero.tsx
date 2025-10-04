@@ -6,7 +6,7 @@ import { TrendingUp, Award, Clock, Globe } from "lucide-react";
 const slides = [
   // Style 1: Changing the core service/concept
   {
-    image: "https://images.unsplash.com/photo-1475274047050-1d0c0975c63e?q=80&w=1740&auto=format&fit=crop",
+    image: "/homebanner1.png",
     align: 'center',
     texts: [
       { line1: "Delivering Excellence in", line2: "Technology" },
@@ -20,7 +20,7 @@ const slides = [
   },
   // Style 2: Changing the core value/quality
   {
-    image: "https://images.unsplash.com/photo-1506443432602-ac2fcd6f54e0?q=80&w=1808&auto=format&fit=crop",
+    image: "/homebanner2.png",
     align: 'center',
     texts: [
       { line1: "Building Your Vision With", line2: "Passion" },
@@ -34,7 +34,7 @@ const slides = [
   },
   // Style 3: Left-aligned, changing technical specifics
   {
-    image: "https://images.unsplash.com/photo-1534156117963-175e14cf87b3?q=80&w=1740&auto=format&fit=crop",
+    image: "/homebanner3.png",
     align: 'left',
     texts: [
       { line1: "Empowering Growth with", line2: "Intelligent Data Solutions", line3: "Leveraging Modern Tools like", line4: "Power BI and Tableau" },
@@ -48,7 +48,7 @@ const slides = [
   },
    // Style 4: Left-aligned, changing business outcomes
   {
-    image: "https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=1740&auto=format&fit=crop",
+    image: "/homebanner4.png",
     align: 'left',
     texts: [
       { line1: "Revolutionize Your Business to", line2: "Maximize Your ROI", line3: "Through Strategic Tools like", line4: "Agile and Scrum Methodologies" },
@@ -62,7 +62,7 @@ const slides = [
   },
   // Style 5: Changing the primary action/verb
   {
-    image: "https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?q=80&w=1813&auto=format&fit=crop",
+    image: "/homebanner5.png",
     align: 'center',
     texts: [
       { line1: "Engineering", line2: "the Future, Together." },
@@ -110,7 +110,7 @@ export default function ImageSlider() {
     setActiveStep((prev) => (prev - 1 + maxSteps) % maxSteps);
     setActiveTextIndex(0);
   };
-  const handleDotClick = (index) => {
+  const handleDotClick = (index: number) => {
     setActiveStep(index);
     setActiveTextIndex(0);
   };
@@ -124,7 +124,7 @@ export default function ImageSlider() {
   ];
 
   const currentSlide = slides[activeStep];
-  const currentText = currentSlide.texts[activeTextIndex];
+  const currentText = currentSlide.texts[activeTextIndex] as { line1: string; line2: string; line3?: string; line4?: string };
 
   return (
     <div className="relative w-full rounded-lg">

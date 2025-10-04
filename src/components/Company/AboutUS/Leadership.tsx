@@ -2,7 +2,13 @@
 
 import React from 'react';
 
-const TeamMemberCard = ({ imgSrc, name, title }) => (
+type TeamMemberCardProps = {
+    imgSrc: string;
+    name: string;
+    title: string;
+};
+
+const TeamMemberCard: React.FC<TeamMemberCardProps> = ({ imgSrc, name, title }) => (
     <div className="text-center p-4 rounded-lg transition-all duration-300 hover:shadow-2xl hover:shadow-teal-500/20 hover:-translate-y-2 cursor-pointer">
         <img 
             src={imgSrc} 
@@ -24,10 +30,10 @@ export default function LeadershipTeamSection() {
                     </h2>
                 </div>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-12">
-                    <TeamMemberCard imgSrc="https://www.canopusinfosystems.com/wp-content/uploads/2021/08/Mustafa-1-300x300-1.jpg" name="Mustafa Kheraluwala" title="CEO & Co-founder" />
-                    <TeamMemberCard imgSrc="https://www.canopusinfosystems.com/wp-content/uploads/2021/08/Gaurav-1-300x300-1.jpg" name="Gaurav Goyal" title="CTO & Co-founder" />
-                    <TeamMemberCard imgSrc="https://www.canopusinfosystems.com/wp-content/uploads/2021/08/Aarti-1-300x300-1.jpg" name="Aarti Singh" title="Business Manager - USA" />
-                    <TeamMemberCard imgSrc="https://www.canopusinfosystems.com/wp-content/uploads/2021/08/Aqeel-1-300x300-1.jpg" name="Aqeel Agrawal" title="VP - BI & Analytics" />
+                    <TeamMemberCard imgSrc="" name="Mustafa Kheraluwala" title="CEO & Co-founder" />
+                    <TeamMemberCard imgSrc="" name="Gaurav Goyal" title="CTO & Co-founder" />
+                    <TeamMemberCard imgSrc="" name="Aarti Singh" title="Business Manager - USA" />
+                    <TeamMemberCard imgSrc="" name="Aqeel Agrawal" title="VP - BI & Analytics" />
                 </div>
             </div>
         </section>

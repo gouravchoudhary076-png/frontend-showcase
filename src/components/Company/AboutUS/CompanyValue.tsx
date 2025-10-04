@@ -3,7 +3,14 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Leaf, Users, Globe, Heart, Handshake, Lightbulb } from 'lucide-react';
 
-const ValueCard = ({ icon, title, animationClass, delay }) => (
+interface ValueCardProps {
+    icon: React.ReactNode;
+    title: string;
+    animationClass: string;
+    delay: string;
+}
+
+const ValueCard = ({ icon, title, animationClass, delay }: ValueCardProps) => (
     <div 
         className={`text-center p-6 border border-green-400/30 rounded-lg transition-all duration-700 ease-out ${animationClass} bg-black/20 backdrop-blur-sm hover:bg-black/40`}
         style={{ transitionDelay: delay }}
@@ -52,7 +59,7 @@ export default function CompanyValuesSection() {
             ref={valuesRef}
             className="py-16 sm:py-20 text-white"
             style={{
-                backgroundImage: "url('https://www.canopusinfosystems.com/wp-content/themes/ZennoSquad/assets/images/value-bg.jpg')",
+                backgroundImage: "url('')",
                 backgroundSize: 'cover',
                 backgroundPosition: 'center'
             }}

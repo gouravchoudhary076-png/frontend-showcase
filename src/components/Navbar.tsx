@@ -4,26 +4,30 @@ import React, { useEffect, useRef, useState } from "react";
 import { ChevronDown, Menu, X } from "lucide-react";
 
 export default function Navbar() {
-  const [openDropdown, setOpenDropdown] = useState(null);
+  const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const [activePath, setActivePath] = useState("");
-  const containerRef = useRef(null);
+  const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     // Component ke load hone par current URL path set karein
     setActivePath(window.location.pathname);
 
-    const handleClickOutside = (event) => {
-      if (containerRef.current && !containerRef.current.contains(event.target)) {
+    const handleClickOutside = (event: MouseEvent) => {
+      if (containerRef.current && !containerRef.current.contains(event.target as Node)) {
         setOpenDropdown(null);
-        setIsMobileMenuOpen(false);
+        // Only close mobile menu if the click is outside the menu AND the button
+        if (isMobileMenuOpen) {
+          setIsMobileMenuOpen(false);
+        }
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
     return () => document.removeEventListener("mousedown", handleClickOutside);
-  }, []);
+  }, [isMobileMenuOpen]);
 
   const handleMobileLinkClick = () => {
+    // Close the mobile menu and any open dropdowns when a link is clicked
     setIsMobileMenuOpen(false);
     setOpenDropdown(null);
   };
@@ -35,7 +39,7 @@ export default function Navbar() {
       href: "#",
       submenu: [
         { name: "About Us", href: "/company/aboutus" },
-       
+        
       ],
     },
     {
@@ -43,8 +47,8 @@ export default function Navbar() {
       href: "#",
       submenu: [
         { name: "LLM Development", href: "/services/llm" },
-        { name: "Business Intelligence", href: "/services/bi" },
-        { name: "Data Engineering", href: "/services/data-engineering" },
+        { name: "Business Intelligence", href: "/services/business" },
+        { name: "Data Engineering", href: "/services/dataengg" },
         { name: "Salesforce Consulting", href: "/services/salesforce" },
         { name: "DevOps Consulting", href: "/services/devops" },
         { name: "Drone & IoT Development", href: "/services/drone-iot" },
@@ -146,10 +150,10 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* Mobile Menu Content */}
+      {/* Mobile Menu Content - FIX: Added max-h and overflow for scrolling */}
       <div
         id="mobile-menu"
-        className={`md:hidden ${isMobileMenuOpen ? "block" : "hidden"} bg-white border-t border-gray-200`}
+        className={`md:hidden ${isMobileMenuOpen ? "block" : "hidden"} bg-white border-t border-gray-200 max-h-[80vh] overflow-y-auto`}
       >
         <div className="px-2 pt-2 pb-3 space-y-1 sm:px-3">
           {navLinks.map((link) => {
@@ -203,4 +207,3 @@ export default function Navbar() {
     </header>
   );
 }
-

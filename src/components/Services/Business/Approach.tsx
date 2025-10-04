@@ -21,10 +21,17 @@ const useScrollAnimation = (threshold = 0.1) => {
             if (ref.current) observer.unobserve(ref.current);
         };
     }, [threshold]);
-    return [ref, isVisible];
+    return [ref, isVisible] as const;
 };
 
-const ApproachCard = ({ icon, title, description, color }) => (
+interface ApproachCardProps {
+    icon: React.ReactNode;
+    title: string;
+    description: string;
+    color: string;
+}
+
+const ApproachCard: React.FC<ApproachCardProps> = ({ icon, title, description, color }) => (
     <div className={`p-8 rounded-lg text-white shadow-lg`} style={{ backgroundColor: color }}>
         <div className="mb-4">{icon}</div>
         <h3 className="font-bold text-xl mb-2">{title}</h3>
@@ -32,7 +39,12 @@ const ApproachCard = ({ icon, title, description, color }) => (
     </div>
 );
 
-const IndustryCard = ({ image, name }) => (
+interface IndustryCardProps {
+    image: string;
+    name: string;
+}
+
+const IndustryCard: React.FC<IndustryCardProps> = ({ image, name }) => (
     <div className="relative rounded-lg overflow-hidden group">
         <img src={image} alt={name} className="w-full h-48 object-cover transform group-hover:scale-110 transition-transform duration-300" />
         <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">

@@ -4,30 +4,35 @@ import { motion } from "framer-motion";
 
 // Tech stack data
 const llmTechStack = [
-  { name: "OpenAI", logoUrl: "/gpt.png" },
-  { name: "Anthropic Claude", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Anthropic" },
-  { name: "LangChain", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=LangChain" },
-  { name: "LlamaIndex", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=LlamaIndex" },
-  { name: "vLLM", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=vLLM" },
+  { name: "OpenAI", logoUrl: "/gpt2.png" },
+  { name: "Anthropic Claude", logoUrl: "/AnthropicClaude.png" },
+  { name: "LangChain", logoUrl: "/langchain.jpg" },
+  { name: "LlamaIndex", logoUrl: "/LlamaIndex.jpg" },
+  { name: "vLLM", logoUrl: "/vllm.png" },
   { name: "Mistral", logoUrl: "/Mistral.png" },
-  { name: "Gemma", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Gemma" },
-  { name: "DeepSpeed", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=DeepSpeed" },
+  { name: "Gemma", logoUrl: "/gemma.png" },
+  { name: "DeepSpeed", logoUrl: "/deepspeed.png" },
 ];
 
 const aiIntegrationStack = [
-  { name: "Azure OpenAI", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Azure" },
-  { name: "AWS Bedrock", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Bedrock" },
-  { name: "Google Vertex AI", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=VertexAI" },
-  { name: "ONNX", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=ONNX" },
-  { name: "Triton Inference", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Triton" },
-  { name: "Pinecone", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Pinecone" },
-  { name: "Weaviate", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Weaviate" },
-  { name: "ChromaDB", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=Chroma" },
-  { name: "FAISS", logoUrl: "https://placehold.co/100x100/23B8AE/FFF?text=FAISS" },
+  { name: "Azure OpenAI", logoUrl: "/azure.png" },
+  { name: "AWS Bedrock", logoUrl: "/AWS bedrock.png" },
+  { name: "Google Vertex AI", logoUrl: "/Google Vertex AI.png" },
+  { name: "ONNX", logoUrl: "/ONNX.png" },
+  { name: "Triton Inference", logoUrl: "/Triton Inference Server.png" },
+  { name: "Pinecone", logoUrl: "/Pinecone.png" },
+  { name: "Weaviate", logoUrl: "/Weaviate.png" },
+  { name: "ChromaDB", logoUrl: "/Chromadb.png" },
+  { name: "FAISS", logoUrl: "/FAISS.png" },
 ];
 
+interface TechCategoryProps {
+  title: string;
+  technologies: { name: string; logoUrl: string }[];
+}
+
 // Reusable Tech Category Component with Framer Motion
-const TechCategory = ({ title, technologies }) => {
+const TechCategory = ({ title, technologies }: TechCategoryProps) => {
   return (
     <motion.div
       className="bg-white p-6 sm:p-8 rounded-xl border border-gray-200 shadow-lg"

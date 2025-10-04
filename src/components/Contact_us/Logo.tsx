@@ -2,12 +2,9 @@
 import React from 'react';
 
 const logos = [
-    { name: 'Brandlive', logo: 'https://cdn.worldvectorlogo.com/logos/brandlive.svg' },
-    { name: 'Humana', logo: 'https://cdn.worldvectorlogo.com/logos/humana-1.svg' },
-    { name: 'Quantcast', logo: 'https://cdn.worldvectorlogo.com/logos/quantcast.svg' },
-    { name: 'DEKRA', logo: 'https://cdn.worldvectorlogo.com/logos/dekra-1.svg' },
-    { name: 'Verizon', logo: 'https://cdn.worldvectorlogo.com/logos/verizon-2015.svg' },
-    { name: 'Tech Mahindra', logo: 'https://cdn.worldvectorlogo.com/logos/tech-mahindra.svg' },
+   
+    { name: 'Verizon', logo: '/verizon.png' },
+    { name: 'Tech Mahindra', logo: '/global.png' },
 ];
 
 export default function ClientLogosSection() {

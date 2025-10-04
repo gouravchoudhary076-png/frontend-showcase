@@ -4,29 +4,29 @@ import React, { useState, useEffect, useRef } from 'react';
 import { CheckCircle, Zap, Shield, Users, Globe, BrainCircuit, BarChart, Settings, Database, Activity, Target } from 'lucide-react';
 
 // Custom Hook for Scroll Animations
-const useScrollAnimation = (threshold = 0.1) => {
+const useScrollAnimation = (threshold = 0.1): [React.RefObject<HTMLElement>, boolean] => {
     const [isVisible, setIsVisible] = useState(false);
-    const ref = useRef(null);
+    const ref = useRef<HTMLElement>(null);
 
     useEffect(() => {
         const observer = new IntersectionObserver(
             ([entry]) => {
-                if (entry.isIntersecting) setIsVisible(true);
-                else setIsVisible(false);
+                setIsVisible(entry.isIntersecting);
             },
             { threshold }
         );
 
-        if (ref.current) observer.observe(ref.current);
+        const currentRef = ref.current;
+        if (currentRef) observer.observe(currentRef);
         return () => {
-            if (ref.current) observer.unobserve(ref.current);
+            if (currentRef) observer.unobserve(currentRef);
         };
-    }, [threshold]);
+    }, [ref, threshold]);
 
     return [ref, isVisible];
 };
 
-const FeatureCard = ({ icon, title, description }) => (
+const FeatureCard = ({ icon, title, description }: { icon: React.ReactNode; title: string; description: string; }) => (
     <div className="bg-gray-800 p-6 rounded-lg text-center transform hover:-translate-y-2 transition-transform duration-300">
         <div className="inline-block text-cyan-400 mb-4">{icon}</div>
         <h3 className="font-bold text-lg mb-2">{title}</h3>
@@ -34,7 +34,7 @@ const FeatureCard = ({ icon, title, description }) => (
     </div>
 );
 
-const ServiceItem = ({ icon, title, description }) => (
+const ServiceItem = ({ icon, title, description }: { icon: React.ReactNode; title: string; description: string; }) => (
      <div className="flex items-start space-x-4">
         <div className="flex-shrink-0 text-green-600 mt-1">{icon}</div>
         <div>

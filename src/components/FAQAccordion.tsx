@@ -18,8 +18,17 @@ const SparklesIcon = () => (
 
 
 // --- Reusable Components ---
+interface FormInputProps {
+    id: string;
+    name: string;
+    type?: string;
+    placeholder: string;
+    value: string;
+    onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => void;
+}
+
 // Custom Input field
-const FormInput = ({ id, name, type = 'text', placeholder, value, onChange }) => (
+const FormInput = ({ id, name, type = 'text', placeholder, value, onChange }: FormInputProps) => (
     <div>
         <label htmlFor={id} className="sr-only">{placeholder}</label>
         <input
@@ -49,7 +58,7 @@ const ContactForm = () => {
     const [geminiResponse, setGeminiResponse] = useState('');
     const [formSubmitted, setFormSubmitted] = useState(false);
 
-    const handleChange = (e) => {
+    const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
         const { name, value } = e.target;
         setFormData(prevState => ({ ...prevState, [name]: value }));
     };
@@ -84,7 +93,7 @@ const ContactForm = () => {
         }
     };
 
-    const handleSubmit = async (e) => {
+    const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
         e.preventDefault();
         console.log("Form submitted:", formData);
         setFormSubmitted(true);
@@ -103,7 +112,7 @@ const ContactForm = () => {
                     <FormInput id="phone" name="phone" type="tel" placeholder="Phone Number" value={formData.phone} onChange={handleChange} />
                     <div>
                         <label htmlFor="message" className="sr-only">Your Message</label>
-                        <textarea id="message" name="message" rows="5" placeholder="Your Message" value={formData.message} onChange={handleChange} className="w-full px-4 py-2.5 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 transition text-sm" required></textarea>
+                        <textarea id="message" name="message" rows={5} placeholder="Your Message" value={formData.message} onChange={handleChange} className="w-full px-4 py-2.5 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 transition text-sm" required></textarea>
                     </div>
                     <div className="flex items-center justify-center p-3 border border-gray-300 rounded-md bg-gray-50">
                         <p className="text-gray-500 text-xs">reCAPTCHA Placeholder</p>
@@ -133,22 +142,10 @@ const ContactForm = () => {
 const HelpSection = () => {
     // Logo data for the carousel - now with 16 logos
     const logos = [
-        { name: 'Verizon', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Verizon' },
-        { name: 'UNOC', src: 'https://placehold.co/150x50/f0f0f0/333333?text=UNOC' },
-        { name: 'Crave Retail', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Crave+Retail' },
-        { name: 'Apex Global', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Apex+Global' },
-        { name: 'NextCorp', src: 'https://placehold.co/150x50/f0f0f0/333333?text=NextCorp' },
-        { name: 'Innovate Inc', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Innovate+Inc' },
-        { name: 'Quantum', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Quantum' },
-        { name: 'Stellar', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Stellar' },
-        { name: 'Pioneer', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Pioneer' },
-        { name: 'Momentum', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Momentum' },
-        { name: 'Synergy', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Synergy' },
-        { name: 'Catalyst', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Catalyst' },
-        { name: 'Zenith', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Zenith' },
-        { name: 'Evolve', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Evolve' },
-        { name: 'Fusion', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Fusion' },
-        { name: 'Vertex', src: 'https://placehold.co/150x50/f0f0f0/333333?text=Vertex' },
+        { name: 'Verizon', src: '/verizon.png' },
+       
+        { name: 'Apex Global', src: 'global.png' },
+       
     ];
     
     // We duplicate the logos to create a seamless loop

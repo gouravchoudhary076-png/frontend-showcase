@@ -1,26 +1,13 @@
 "use client";
 
 import React from "react";
-import { motion } from "framer-motion";
+import { motion, Variants } from "framer-motion";
 import { useInView } from "react-intersection-observer";
 
 const companies = [
-  { name: 'Quantcast', logo: 'https://cdn.worldvectorlogo.com/logos/quantcast.svg' },
-  { name: 'Dedrone', logo: 'https://images.crunchbase.com/image/upload/c_lpad,h_170,w_170,f_auto,b_white,q_auto:eco,dpr_1/v1486994751/pco42k4y5ys0wefmszgc.png' },
-  { name: 'Verizon', logo: 'https://cdn.worldvectorlogo.com/logos/verizon-2015.svg' },
-  { name: 'UNOC', logo: 'https://unoc.co.ug/wp-content/uploads/2020/02/UNOC-Logo-High-Resolution-copy-300x176.jpg' },
-  { name: 'Crave Retail', logo: 'https://images.crunchbase.com/image/upload/c_lpad,h_170,w_170,f_auto,b_white,q_auto:eco,dpr_1/pwe75qc5x2r3y4klifjq' },
-  { name: 'Apex Global', logo: 'https://images.crunchbase.com/image/upload/c_lpad,h_170,w_170,f_auto,b_white,q_auto:eco,dpr_1/v1475742911/mtb2ewx2n1lfhpzmxrfp.png' },
-  { name: 'Symptomate', logo: 'https://cdn.worldvectorlogo.com/logos/symptomate.svg' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
-  { name: 'Anwar DI', logo: '/AWS.png' },
+   { name: 'Verizon', logo: '/verizon.png' },
+  { name: 'Apex Global', logo: '/global.png' },
+
 ];
 
 const WavyUnderline = () => (
@@ -44,7 +31,7 @@ const WavyUnderline = () => (
 const TrustedBy = () => {
   const { ref, inView } = useInView({ threshold: 0.2 }); // <-- removed triggerOnce
 
-  const logoVariants = {
+  const logoVariants: Variants = {
     hidden: { opacity: 0, y: -50, scale: 0.5 },
     visible: (i: number) => ({
       opacity: 1,

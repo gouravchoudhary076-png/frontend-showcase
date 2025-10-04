@@ -8,15 +8,6 @@ interface FeatureHighlightProps {
   description: string;
 }
 
-// --- FONT IMPORT (Recommended) ---
-// Add the 'Poppins' font to your project by including in <head> of index.html:
-/*
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-*/
-
-// --- COMPONENT 1: The Main Container (QualitySection.tsx) ---
 
 const QualitySection: React.FC = () => {
 

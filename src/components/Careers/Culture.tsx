@@ -4,7 +4,7 @@ import React from 'react';
 import { Leaf, Users, Zap, HeartHandshake } from 'lucide-react';
 
 // Component for Culture/Values cards
-const CultureCard = ({ icon, title, description }) => (
+const CultureCard = ({ icon, title, description }: { icon: React.ReactNode; title: string; description: string; }) => (
   <div className="bg-white p-8 rounded-lg text-center border border-gray-100 shadow-sm hover:shadow-md transition-shadow">
     <div className="inline-block p-4 bg-emerald-100 rounded-full mb-4">
       {icon}

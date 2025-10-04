@@ -4,7 +4,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { Users, Globe, Award, Shield } from 'lucide-react';
 
 // Card component sirf isi file mein istemal hoga
-const InfoCard = ({ icon, title, description }) => (
+const InfoCard = ({ icon, title, description }: { icon: React.ReactNode, title: string, description: string }) => (
     <div className="flex flex-col items-center text-center p-4">
         <div className="flex-shrink-0 text-green-600 mb-4">{icon}</div>
         <div>
@@ -64,7 +64,7 @@ export default function WhoWeAreSection() {
                     </div>
                     <div className={`transition-all duration-1000 ease-out ${isWhoWeAreVisible ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-full'}`}>
                         <img 
-                            src="https://images.unsplash.com/photo-1560250056-be7f0921a2f3?q=80&w=2809&auto=format&fit=crop" 
+                            src="/handshake.png" 
                             alt="Business handshake" 
                             className="rounded-lg shadow-2xl w-full h-auto"
                         />

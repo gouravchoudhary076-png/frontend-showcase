@@ -73,17 +73,30 @@ const expertiseData = [
 ];
 
 // Reusable component for the parallax effect sections
-const ParallaxSection = ({ imageUrl, children, className }) => (
+interface ParallaxSectionProps {
+    imageUrl: string;
+    children: React.ReactNode;
+    className?: string;
+}
+
+const ParallaxSection: React.FC<ParallaxSectionProps> = ({ imageUrl, children, className }) => (
     <div
         className={`relative bg-cover bg-center bg-no-repeat bg-fixed ${className}`}
-        style={{ backgroundImage: `url('${imageUrl}')` }}
+        style={{ backgroundImage: `url(${imageUrl})` }}
     >
         {children}
     </div>
 );
 
 // Component for a single capability card
-const CapabilityCard = ({ imgSrc, alt, title, color }) => (
+interface CapabilityCardProps {
+    imgSrc: string;
+    alt: string;
+    title: string;
+    color: string;
+}
+
+const CapabilityCard: React.FC<CapabilityCardProps> = ({ imgSrc, alt, title, color }) => (
     <div className="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300 ease-in-out">
         <img src={imgSrc} alt={alt} className="w-full h-48 object-cover" />
         <div className="p-6 text-center">

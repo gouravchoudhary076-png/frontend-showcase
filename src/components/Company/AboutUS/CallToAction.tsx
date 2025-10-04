@@ -7,7 +7,7 @@ export default function CallToActionSection() {
         <section className="bg-lime-500">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 flex flex-col md:flex-row justify-between items-center text-white">
                 <p className="text-center md:text-left mb-6 md:mb-0 text-base md:text-lg">
-                    Please email us at <a href="mailto:sales@canopusinfosystems.com" className="font-bold underline hover:text-gray-200">sales@canopusinfosystems.com</a> for your custom software development needs, software, data science/ML consultancy and platform implementation.
+                    Please email us at <a href="" className="font-bold underline hover:text-gray-200">.com</a> for your custom software development needs, software, data science/ML consultancy and platform implementation.
                 </p>
                 <a 
                     href="#" 
